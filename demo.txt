@@ -1,0 +1,4 @@
+Data extraction Arguments:
+    -> latitude longitude file
+    -> data-date
+    -> s3 output path
